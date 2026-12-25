@@ -50,7 +50,7 @@
  <CostCategoriesView v-if="auth.user?.workspace_id" />
 
  <div class="text-center text-xs text-gray-400 dark:text-gray-500 pt-2">
- 个人 PM {{ APP_VERSION }}
+ 应龙·云 {{ APP_VERSION }}
  </div>
  </div>
 </template>

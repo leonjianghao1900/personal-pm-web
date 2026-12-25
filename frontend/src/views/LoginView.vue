@@ -1,10 +1,14 @@
 <template>
   <div class="min-h-screen flex items-center justify-center p-4">
     <GlassCard class="w-full max-w-md p-6 md:p-8">
-      <div class="text-2xl font-bold bg-gradient-to-r from-apple-blue to-apple-purple bg-clip-text text-transparent">
-        个人 PM
+      <div class="flex items-center gap-3">
+        <BrandMark img-class="h-14 w-14 rounded-2xl shrink-0" />
+        <div>
+          <div class="text-2xl font-bold tracking-tight">应龙·云</div>
+          <div class="text-sm text-gray-500">Yinglong</div>
+        </div>
       </div>
-      <p class="mt-1 text-sm text-gray-500">登录后进入你所在的工作区。多人可以共用同一个工作区。</p>
+      <p class="mt-3 text-sm text-gray-500">登录后进入你所在的工作区。多人可以共用同一个工作区。</p>
       <form class="mt-6 space-y-4" @submit.prevent="onSubmit">
         <label class="block text-sm">
           <span class="text-gray-500">邮箱</span>
@@ -30,6 +34,7 @@
 import { ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import GlassCard from '@/components/GlassCard.vue'
+import BrandMark from '@/components/BrandMark.vue'
 import { useAuthStore } from '@/stores/auth'
 
 const email = ref('')
