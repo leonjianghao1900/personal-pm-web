@@ -1,5 +1,7 @@
 # personal-pm-web
 
+> **双向互通：** `personal-pm-web`（Web 版）与 Python 本地原生桌面版 [personal-pm-desktop](https://github.com/leonjianghao1900/personal-pm-desktop)（PySide6 + SQLite，支持 Windows / macOS）功能保持一致。两端的数据库结构以及单工作区 ZIP / JSON 导入导出格式双向互通，数据可在 Web 版与桌面版之间互相导入导出。桌面版仓库：https://github.com/leonjianghao1900/personal-pm-desktop
+
 多人使用的个人项目管理。项目、任务和费用按工作区隔开，打开浏览器就能用。
 
 界面来自本地版 [personal-pm](https://github.com/leonjianghao1900/personal-pm)。本仓库是它的云端版：后端跑在 Cloudflare 上，数据放在 D1 和 R2 里。
