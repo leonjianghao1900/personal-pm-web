@@ -1,7 +1,7 @@
 ﻿<template>
  <aside class="glass-card md:sticky md:top-5 p-2 md:p-3 flex flex-row md:flex-col items-center gap-1 self-start overflow-x-auto">
- <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl font-bold shrink-0">
- <span class="bg-gradient-to-br from-apple-blue to-apple-purple bg-clip-text text-transparent">◉</span>
+ <div class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" title="应龙·云">
+  <BrandMark img-class="h-10 w-10 rounded-[12px]" />
  </div>
  <div class="hidden md:block w-8 h-px bg-black/10 dark:bg-white/10 my-1"></div>
  <template v-if="canUsePm">
@@ -19,6 +19,7 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import RailIcon from './RailIcon.vue'
+import BrandMark from './BrandMark.vue'
 import { useAuthStore } from '@/stores/auth'
 
 const route = useRoute()

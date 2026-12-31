@@ -1,8 +1,12 @@
 ﻿<template>
  <GlassCard class="flex flex-wrap items-center justify-between gap-3 px-4 md:px-5 py-3">
  <div class="flex items-center gap-3">
- <div class="text-lg font-bold bg-gradient-to-r from-apple-blue to-apple-purple bg-clip-text text-transparent">
- 📋 个人 PM
+ <div class="flex items-center gap-2 min-w-0">
+  <BrandMark img-class="h-8 w-8 rounded-[10px] shrink-0" />
+  <div class="leading-tight min-w-0">
+   <div class="text-lg font-bold tracking-tight truncate">应龙·云</div>
+   <div class="hidden sm:block text-[11px] text-gray-400 dark:text-gray-500">Yinglong</div>
+  </div>
  </div>
  <div class="relative" ref="menuRef">
  <button @click.stop="toggleMenu"
@@ -72,6 +76,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import GlassCard from './GlassCard.vue'
+import BrandMark from './BrandMark.vue'
 import { useRoute } from 'vue-router'
 import { useProjectsStore } from '@/stores/projects'
 import { useAuthStore } from '@/stores/auth'
